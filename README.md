@@ -1,4 +1,4 @@
-#  FOSOL: Predicting Weather Conditions of Various States (2024–2025) using Regression
+#  FOSOL: Data Visualization and Weather Data Estimation
 
 *Student:* Samapti Saha  
 *Course/Batch:* Four-Year Undergraduate Programme in Statistics  
